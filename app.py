@@ -29,6 +29,8 @@ def reiniciar_sesion():
     st.session_state.respuestas = {}
     st.session_state.nombre_bodega = ""
     st.session_state.resultado = None
+    for clave in PREGUNTAS_OBLIGATORIAS:
+        st.session_state[f"widget_{clave}"] = None
 
 
 st.title("🏪 DatosClaros")
