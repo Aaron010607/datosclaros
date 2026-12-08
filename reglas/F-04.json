@@ -1,0 +1,41 @@
+[
+  {
+    "id_regla": "REG-10",
+    "ficha": "F-04",
+    "titulo": "Colocar el cartel informativo reglamentario de videovigilancia",
+    "pregunta_clave": "p8_tiene_camaras",
+    "valor_activador": "Si",
+    "prioridad": "Alta",
+    "accion_practica": "Pega un cartel visible en la entrada de la bodega indicando: 'ZONA VIDEOVIGILADA', el nombre/RUC del dueño de la bodega y donde puede acudir el cliente para ejercer sus derechos.",
+    "articulo_ley": "Ley N. 29733, Art. 18; Directiva de Videovigilancia ANPD",
+    "norma": "Ley de Proteccion de Datos Personales",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  },
+  {
+    "id_regla": "REG-11",
+    "ficha": "F-04",
+    "titulo": "Evitar grabar la via publica de forma innecesaria y limitar el plazo",
+    "pregunta_clave": "p8_tiene_camaras",
+    "valor_activador": "Si",
+    "prioridad": "Media",
+    "accion_practica": "Orienta las camaras hacia el interior de tu tienda y puerta de acceso (no hacia la calle o casas vecinas) y configura el grabador para que borre los videos automaticamente entre 30 y 60 dias.",
+    "articulo_ley": "Ley N. 29733, Art. 7 (Principio de Proporcionalidad); Directiva ANPD",
+    "norma": "Ley de Proteccion de Datos Personales",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  },
+  {
+    "id_regla": "REG-12",
+    "ficha": "F-04",
+    "titulo": "Resguardar los documentos y DNI de tus trabajadores",
+    "pregunta_clave": "p9_tiene_trabajadores",
+    "valor_activador": "Si",
+    "prioridad": "Alta",
+    "accion_practica": "Guarda los contratos, copias de DNI y datos de contacto de tus trabajadores en un folder cerrado bajo llave, usalos solo para fines laborales e inscribe el 'Banco de Datos de Trabajadores' en el RNPDP.",
+    "articulo_ley": "Ley N. 29733, Arts. 16 y 28; D.S. N. 016-2024-JUS, Art. 35",
+    "norma": "Ley de Proteccion de Datos Personales",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  }
+]

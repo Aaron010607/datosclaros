@@ -1,0 +1,41 @@
+[
+  {
+    "id_regla": "REG-07",
+    "ficha": "F-03",
+    "titulo": "Pedir permiso expreso antes de enviar ofertas por WhatsApp",
+    "pregunta_clave": "p6_whatsapp_ofertas",
+    "valor_activador": "Si",
+    "prioridad": "Alta",
+    "accion_practica": "No agregues vecinos a grupos ni envies catalogos por WhatsApp sin preguntarles antes. Pideles que te escriban 'ACEPTO OFERTAS' para tener prueba de su permiso.",
+    "articulo_ley": "Ley N. 29733, Art. 13.5; D.S. N. 016-2024-JUS, Art. 22",
+    "norma": "Ley de Proteccion de Datos Personales",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  },
+  {
+    "id_regla": "REG-08",
+    "ficha": "F-03",
+    "titulo": "Usar listas de difusion en lugar de grupos abiertos",
+    "pregunta_clave": "p7_grupo_abierto",
+    "valor_activador": "Si",
+    "prioridad": "Alta",
+    "accion_practica": "Reemplaza los grupos publicos de WhatsApp (donde todos ven los numeros de tus demas clientes) por 'Listas de Difusion', asi proteges la privacidad de tus caseros.",
+    "articulo_ley": "Ley N. 29733, Art. 9 y Art. 16 (Principio de Seguridad)",
+    "norma": "Ley de Proteccion de Datos Personales",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  },
+  {
+    "id_regla": "REG-09",
+    "ficha": "F-03",
+    "titulo": "Incluir opcion simple para dejar de recibir publicidad",
+    "pregunta_clave": "p6_whatsapp_ofertas",
+    "valor_activador": "Si",
+    "prioridad": "Media",
+    "accion_practica": "Al final de tus mensajes promocionales agrega una linea corta: 'Si no deseas recibir mas ofertas, responde SALIR y te retiramos de inmediato'.",
+    "articulo_ley": "D.S. N. 016-2024-JUS, Art. 22",
+    "norma": "Reglamento de la Ley N. 29733",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  }
+]

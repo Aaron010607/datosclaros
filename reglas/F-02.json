@@ -1,0 +1,41 @@
+[
+  {
+    "id_regla": "REG-04",
+    "ficha": "F-02",
+    "titulo": "Guardar el cuaderno de fiado en un lugar seguro y cerrado",
+    "pregunta_clave": "p4_cuaderno_fiado",
+    "valor_activador": "Si",
+    "prioridad": "Alta",
+    "accion_practica": "No dejes el cuaderno de fiado o agenda sobre el mostrador a la vista del publico. Guardalo en un cajon con llave al cerrar o cuando no lo estes usando.",
+    "articulo_ley": "Ley N. 29733, Art. 9 y Art. 16; D.S. N. 016-2024-JUS, Art. 35",
+    "norma": "Ley de Proteccion de Datos Personales",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  },
+  {
+    "id_regla": "REG-05",
+    "ficha": "F-02",
+    "titulo": "Inscribir el banco de datos de clientes en el RNPDP",
+    "pregunta_clave": "p4_cuaderno_fiado",
+    "valor_activador": "Si",
+    "prioridad": "Media",
+    "accion_practica": "Inscribe gratuitamente tu cuaderno o lista de clientes en el portal web del Registro Nacional de Proteccion de Datos Personales (MINJUSDH) como 'Banco de Datos de Clientes'.",
+    "articulo_ley": "Ley N. 29733, Art. 28; D.S. N. 016-2024-JUS, Art. 78",
+    "norma": "Ley de Proteccion de Datos Personales",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  },
+  {
+    "id_regla": "REG-06",
+    "ficha": "F-02",
+    "titulo": "Proteger archivos Excel o listas digitales con contrasenia",
+    "pregunta_clave": "p5_excel_clientes",
+    "valor_activador": "Si",
+    "prioridad": "Alta",
+    "accion_practica": "Si llevas el control de clientes o ventas en una computadora o celular, ponle contrasenia de bloqueo al equipo y clave al archivo Excel para evitar copias no autorizadas.",
+    "articulo_ley": "Ley N. 29733, Art. 16; D.S. N. 016-2024-JUS, Art. 39",
+    "norma": "Ley de Proteccion de Datos Personales",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  }
+]

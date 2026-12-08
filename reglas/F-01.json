@@ -1,0 +1,41 @@
+[
+  {
+    "id_regla": "REG-01",
+    "ficha": "F-01",
+    "titulo": "Informar al cliente antes de anotar sus datos para fiado o delivery",
+    "pregunta_clave": "p1_datos_clientes",
+    "valor_activador": "Si",
+    "prioridad": "Alta",
+    "accion_practica": "Antes de apuntar el nombre, telefono o direccion de un cliente, dile verbalmente o con un cartel pequeño en mostrador: 'Guardamos tus datos solo para gestionar tu fiado o delivery y no los compartimos con nadie'.",
+    "articulo_ley": "Ley N. 29733, Art. 18; D.S. N. 016-2024-JUS, Art. 12",
+    "norma": "Ley de Proteccion de Datos Personales",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  },
+  {
+    "id_regla": "REG-02",
+    "ficha": "F-01",
+    "titulo": "Pedir permiso claro cuando se solicita copia de DNI",
+    "pregunta_clave": "p2_pide_dni",
+    "valor_activador": "Si",
+    "prioridad": "Alta",
+    "accion_practica": "Pide el DNI unicamente cuando sea estrictamente necesario (por ejemplo, creditos altos) y explica al cliente por que lo necesitas y cuando se destruira la copia.",
+    "articulo_ley": "Ley N. 29733, Art. 5 y Art. 13.5",
+    "norma": "Ley de Proteccion de Datos Personales",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  },
+  {
+    "id_regla": "REG-03",
+    "ficha": "F-01",
+    "titulo": "Atender pedidos de clientes para borrar o corregir sus datos",
+    "pregunta_clave": "p3_canal_consulta",
+    "valor_activador": "No",
+    "prioridad": "Media",
+    "accion_practica": "Designa un numero de WhatsApp o el mismo mostrador para que, si un vecino pide corregir su telefono o borrar sus datos tras pagar su deuda, lo hagas en un plazo maximo de 10 dias.",
+    "articulo_ley": "Ley N. 29733, Arts. 19 al 22 (Derechos ARCO)",
+    "norma": "Ley de Proteccion de Datos Personales",
+    "version": "1.0",
+    "fecha_revision": "2026-11-04"
+  }
+]
