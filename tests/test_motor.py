@@ -1,6 +1,10 @@
 from src.generador_pdf import generar_pdf_diagnostico
 from src.motor_reglas import cargar_glosario, cargar_reglas, evaluar_diagnostico
-from src.validador import PREGUNTAS_OBLIGATORIAS, validar_archivo_avance, validar_respuestas
+from src.validador import (
+    PREGUNTAS_OBLIGATORIAS,
+    validar_archivo_avance,
+    validar_respuestas,
+)
 
 
 def test_carga_12_reglas_y_esquema():

@@ -1,8 +1,14 @@
 import json
+
 import streamlit as st
+
 from src.generador_pdf import AVISO_LEGAL, generar_pdf_diagnostico
 from src.motor_reglas import cargar_glosario, evaluar_diagnostico
-from src.validador import PREGUNTAS_OBLIGATORIAS, validar_archivo_avance, validar_respuestas
+from src.validador import (
+    PREGUNTAS_OBLIGATORIAS,
+    validar_archivo_avance,
+    validar_respuestas,
+)
 
 st.set_page_config(
     page_title="DatosClaros | Ley N.º 29733 para Bodegas",
